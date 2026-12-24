@@ -1,0 +1,176 @@
+/* ==========================================================================
+   Limewell design tokens — edit here to re-skin the whole template.
+   8px grid: every spacing / size token is a multiple of 4 (mostly 8).
+   ========================================================================== */
+
+:root {
+  /* Typography */
+  --font-sans: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --fs-11: 0.75rem; /* 12px: smallest text size */
+  --fs-12: 0.75rem;
+  --fs-13: 0.8125rem;
+  --fs-14: 0.875rem;
+  --fs-16: 1rem;
+  --fs-20: 1.25rem;
+  --fs-24: 1.5rem;
+  --fs-32: 2rem;
+  --fs-40: 2.5rem;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --lh-tight: 1.15;
+  --lh-normal: 1.5;
+  --tracking-tight: -0.02em;
+
+  /* Spacing (8px grid) */
+  --sp-4: 4px;
+  --sp-8: 8px;
+  --sp-12: 12px;
+  --sp-16: 16px;
+  --sp-24: 24px;
+  --sp-32: 32px;
+  --sp-40: 40px;
+  --sp-48: 48px;
+  --sp-64: 64px;
+
+  /* Control heights — buttons only ever use these */
+  --h-24: 24px;
+  --h-28: 28px;
+  --h-32: 32px;
+  --h-36: 36px;
+  --h-40: 40px;
+  --h-44: 44px; /* top bars: app topbar, assistant header */
+
+  /* Radius */
+  --r-8: 8px;
+  --r-12: 12px;
+  --r-16: 16px;
+  --r-24: 24px;
+  --r-full: 999px;
+  /* One radius per level, used on every page: card > inner tile > field */
+  --r-card: 24px;
+  --r-inner: 16px;
+  --r-field: 12px;
+
+  /* Layout */
+  --sidebar-w: 248px;
+  --topbar-h: 64px;
+  --content-max: 1440px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 160ms;
+  --dur-med: 320ms;
+  --dur-slow: 900ms;
+
+  /* Fixed series colours (independent of accent) */
+  --sand: #f2c98a;
+  --coral: #ff8a7a;
+  --sand-ink: #3a2706;
+  --coral-ink: #3d0e07;
+}
+
+/* ---------- Light theme ---------- */
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #eef0ef;
+  --surface: #ffffff;
+  --surface-2: #f4f6f5;
+  --surface-3: #e8ebea;
+  --border: #e1e5e3;
+  --border-strong: #cad0cd;
+  --text: #16181a;
+  --text-muted: #5c6168; /* 6.3:1 on white, 5.8:1 on surface-2 */
+  --text-inverse: #ffffff;
+  --track: #edf0ee; /* chart track / empty bar */
+  --grid: #e5e9e7;
+  --positive: #2b6e1a;
+  --negative: #a83d12;
+  --warning: #7a5800;
+  --focus: #16181a;
+  --shadow-sm: 0 1px 2px rgba(20, 22, 18, 0.06);
+  --shadow-md: 0 8px 24px rgba(20, 22, 18, 0.08);
+  --shadow-lg: 0 24px 64px rgba(20, 22, 18, 0.18);
+  --overlay: rgba(16, 18, 16, 0.4);
+  --stripe: rgba(255, 255, 255, 0.28);
+  --chip-dark: #16181a;
+  --chip-dark-text: #ffffff;
+}
+
+/* ---------- Dark theme ---------- */
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0b0f0e;
+  --surface: #151a19;
+  --surface-2: #1c2221;
+  --surface-3: #252c2a;
+  --border: #2a2f2b;
+  --border-strong: #3a403b;
+  --text: #f1f3ef;
+  --text-muted: #a5aba3; /* 7.4:1 on surface */
+  --text-inverse: #101210;
+  --track: #222927;
+  --grid: #262b27;
+  --positive: #8fd46a;
+  --negative: #ff9a6e;
+  --warning: #f2cd57;
+  --focus: #f1f3ef;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.6);
+  --overlay: rgba(0, 0, 0, 0.6);
+  --stripe: rgba(255, 255, 255, 0.22);
+  --chip-dark: #f1f3ef;
+  --chip-dark-text: #101210;
+}
+
+/* ---------- Accent colours ----------
+   --accent        : fills (bars, cards, progress)
+   --accent-soft   : tinted backgrounds
+   --accent-ink    : text/icons placed ON --accent
+   --accent-text   : accent-coloured text on surface (AA ≥ 4.5:1)
+*/
+[data-accent='blue'] {
+  --accent: #2f6bf0;
+  --accent-2: #1f55d6;
+  --accent-soft: #e4edff;
+  --accent-ink: #ffffff;
+  --accent-text: #1f55d6;
+}
+[data-accent='teal'] {
+  --accent: #3cc6b0;
+  --accent-2: #1fa18c;
+  --accent-soft: #dcf4ef;
+  --accent-ink: #032620;
+  --accent-text: #0b6b5c;
+}
+[data-accent='lime'] {
+  --accent: #a6d83b;
+  --accent-2: #7fb52a;
+  --accent-soft: #eef7dc;
+  --accent-ink: #172306;
+  --accent-text: #3f6b0c;
+}
+[data-accent='violet'] {
+  --accent: #b9a2ff;
+  --accent-2: #8f72f0;
+  --accent-soft: #eee8ff;
+  --accent-ink: #1b0c4a;
+  --accent-text: #5a3cc4;
+}
+[data-accent='rose'] {
+  --accent: #f49ac1;
+  --accent-2: #e0679c;
+  --accent-soft: #fde6f0;
+  --accent-ink: #3d0a22;
+  --accent-text: #a8265f;
+}
+
+/* Dark-theme accent text & soft tints */
+[data-theme='dark'][data-accent='blue'] { --accent-soft: #142447; --accent-text: #8db4ff; }
+[data-theme='dark'][data-accent='teal'] { --accent-soft: #0f2f2a; --accent-text: #6fe0cc; }
+[data-theme='dark'][data-accent='lime'] { --accent-soft: #233016; --accent-text: #b8e65c; }
+[data-theme='dark'][data-accent='violet'] { --accent-soft: #241c42; --accent-text: #c9b8ff; }
+[data-theme='dark'][data-accent='rose'] { --accent-soft: #3a1426; --accent-text: #f8b6d3; }
