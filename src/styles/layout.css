@@ -398,10 +398,10 @@
 .drag-handle {
   position: absolute;
   z-index: 3;
-  top: -14px;
+  top: -16px;
   left: 50%;
   translate: -50% 0;
-  height: var(--h-28);
+  height: var(--h-32);
   padding: 0 var(--sp-12);
   display: inline-flex;
   align-items: center;
@@ -568,10 +568,10 @@ body.is-dragging { cursor: grabbing; user-select: none; -webkit-user-select: non
 .widget-remove {
   position: absolute;
   z-index: 3;
-  top: -14px;
+  top: -16px;
   right: 8px;
-  width: var(--h-28);
-  height: var(--h-28);
+  width: var(--h-32);
+  height: var(--h-32);
   display: grid;
   place-items: center;
   padding: 0;
@@ -881,7 +881,7 @@ body:has(.ai-sheet-layer) .to-top { visibility: hidden; }
   .user-chip { width: var(--h-44); min-width: var(--h-44); }
 }
 /* Inside the chat: nothing smaller than 36px. */
-.ai__chat .btn--24, .ai__chat .btn--28, .ai__chat .btn--32 { --btn-h: var(--h-36); }
+.ai__chat .btn--32 { --btn-h: var(--h-36); }
 .notif__btn { position: relative; display: inline-flex; }
 .notif__btn .dot-indicator { pointer-events: none; }
 /* Sheet scroll stays inside the sheet. */
@@ -896,6 +896,7 @@ body:has(.ai-sheet-layer) .to-top { visibility: hidden; }
 @media (pointer: coarse) {
   .ai__chip { min-height: var(--h-40); font-size: var(--fs-14); }
   .ai__input { font-size: 16px; }
+  .ai__composer .ai__composer-row .icon-btn { --btn-h: var(--h-40); }
 }
 /* Landscape phones: a full-width bar is too heavy, keep it compact on the right. */
 @media (max-height: 500px) and (pointer: coarse) {

@@ -34,6 +34,7 @@ import { PRO_URL } from '../components/Shell';
 import { CardStack } from '../components/BankCard';
 import { TxIcon, statusTone } from '../components/TxIcon';
 import { Avatar, Badge, Button, Card, CardHeader, CountUp, RollingNumber, Delta, IconButton, PageHead, Progress, Tabs } from '../components/ui';
+import { useDragScroll } from '../components/useDragScroll';
 import { balanceSeries, contacts, costAnalysis, health, type Goal, type Period } from '../data';
 import { useStore } from '../store';
 import { compactMoney, money, shortDate, signedMoney } from '../format';
@@ -265,7 +266,7 @@ function Allocation() {
         title="Where your money sits"
         sub={`${money(total, false)} across ${pots.length} accounts`}
         actions={
-          <Button variant="ghost" size={28} onClick={() => window.open(PRO_URL, '_blank', 'noreferrer')}>
+          <Button variant="ghost" size={32} onClick={() => window.open(PRO_URL, '_blank', 'noreferrer')}>
             View all <ChevronRight aria-hidden="true" />
           </Button>
         }
@@ -410,6 +411,7 @@ function GoalBoard() {
 }
 
 function MyCards() {
+  const rail = useDragScroll<HTMLDivElement>();
   const { openDialog, navigate } = useApp();
   const { cards } = useStore();
   const [selected, setSelected] = useState<string | null>(null);
@@ -427,7 +429,7 @@ function MyCards() {
         title="My cards"
         sub="Quick actions"
         actions={
-          <Button size={28} onClick={() => openDialog('addCard')}>
+          <Button size={32} onClick={() => openDialog('addCard')}>
             <Plus aria-hidden="true" /> Add card
           </Button>
         }
@@ -452,7 +454,7 @@ function MyCards() {
         </h3>
         <IconButton label="Manage contacts" icon={<Ellipsis />} variant="ghost" size={32} onClick={() => navigate('settings')} />
       </div>
-      <div className="contacts" role="group" aria-label="Choose a contact to send money">
+      <div ref={rail} className="contacts" role="group" aria-label="Choose a contact to send money">
         {contacts.map((c, i) => (
           <div key={c.id} className="tile pop" style={{ ['--i' as string]: i + 5 }}>
             <button

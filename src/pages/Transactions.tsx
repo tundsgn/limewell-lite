@@ -150,7 +150,7 @@ export function Transactions() {
           <div>
             <Button
               variant="ghost"
-              size={28}
+              size={32}
               onClick={() => {
                 setQ('');
                 setCat('all');
@@ -170,7 +170,7 @@ export function Transactions() {
               <tr>
                 <th scope="col">Name</th>
                 <th scope="col" aria-sort={sortDesc ? 'descending' : 'ascending'}>
-                  <Button variant="ghost" size={24} style={{ marginLeft: -8 }} onClick={() => setSortDesc((v) => !v)}>
+                  <Button variant="ghost" size={32} style={{ marginLeft: -8 }} onClick={() => setSortDesc((v) => !v)}>
                     Date <ArrowDownUp aria-hidden="true" />
                   </Button>
                 </th>

@@ -25,10 +25,6 @@
 }
 .btn:active { transform: translateY(1px); }
 .btn svg { width: 16px; height: 16px; flex-shrink: 0; }
-.btn--24 { --btn-h: var(--h-24); padding: 0 var(--sp-8); font-size: var(--fs-12); gap: var(--sp-4); }
-.btn--24 svg { width: 14px; height: 14px; }
-.btn--28 { --btn-h: var(--h-28); padding: 0 var(--sp-12); font-size: var(--fs-12); gap: var(--sp-4); }
-.btn--28 svg { width: 14px; height: 14px; }
 .btn--32 { --btn-h: var(--h-32); padding: 0 var(--sp-12); }
 .btn--36 { --btn-h: var(--h-36); }
 .btn--40 { --btn-h: var(--h-40); padding: 0 var(--sp-24); font-size: var(--fs-14); }
@@ -76,10 +72,10 @@
   background-size: 5px 5px;
   background-repeat: no-repeat;
 }
-.select--sm { height: var(--h-28); border-radius: var(--r-full); font-size: var(--fs-12); padding-left: var(--sp-12); padding-right: var(--sp-24); width: auto; background-position: calc(100% - 13px) 50%, calc(100% - 8px) 50%; }
+.select--sm { height: var(--h-32); border-radius: var(--r-full); font-size: var(--fs-12); padding-left: var(--sp-12); padding-right: var(--sp-24); width: auto; background-position: calc(100% - 13px) 50%, calc(100% - 8px) 50%; }
 .input-icon { position: relative; }
 .input-icon > svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; color: var(--text-muted); pointer-events: none; }
-.input-icon > .input { padding-left: 36px; }
+.input-icon > .input { padding-left: 40px; }
 
 .switch {
   position: relative;
@@ -143,7 +139,7 @@
 }
 @media (hover: hover) { .tab:hover { color: var(--text); } }
 .tab[aria-selected='true'] { background: var(--surface); color: var(--text); box-shadow: var(--shadow-sm); font-weight: var(--fw-semibold); }
-.tabs--sm .tab { height: var(--h-28); font-size: var(--fs-12); padding: 0 var(--sp-8); }
+.tabs--sm .tab { height: var(--h-32); font-size: var(--fs-12); padding: 0 var(--sp-8); }
 
 /* ---------- Card ---------- */
 .card {
@@ -583,8 +579,8 @@
 .card-stack__item .bank-card { min-height: 168px; box-shadow: var(--shadow-md); }
 .card-stack__item[aria-hidden='true'] .bank-card { box-shadow: none; }
 .stack-dot {
-  width: 24px;
-  height: 24px;
+  width: 32px;
+  height: 32px;
   padding: 0;
   border: 0;
   background: transparent;
@@ -641,9 +637,9 @@
   }
   /* One button size on phones: 40px, so every tap target matches. */
   .btn,
-  .btn--24, .btn--28, .btn--32, .btn--36, .btn--40 { --btn-h: var(--h-40); font-size: var(--fs-14); }
+  .btn--32, .btn--36, .btn--40 { --btn-h: var(--h-40); font-size: var(--fs-14); }
   .btn svg { width: 18px; height: 18px; }
-  .btn--24, .btn--28, .btn--32 { padding: 0 var(--sp-16); }
+  .btn--32 { padding: 0 var(--sp-16); }
   .tab, .tabs--sm .tab { height: var(--h-40); padding: 0 var(--sp-16); font-size: var(--fs-14); }
   .select--sm, .input, .select { height: var(--h-40); font-size: 1rem; /* 16px stops iOS zoom on focus */ }
   .swatch { width: 40px; height: 40px; }

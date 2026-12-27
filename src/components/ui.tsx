@@ -5,7 +5,7 @@ import { useCountUp } from '../hooks';
 import { initials, money } from '../format';
 
 /* ---------- Button ---------- */
-type Size = 24 | 28 | 32 | 36 | 40;
+type Size = 32 | 36 | 40;
 type Variant = 'primary' | 'secondary' | 'ghost' | 'accent' | 'danger';
 
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {

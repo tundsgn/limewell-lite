@@ -15,12 +15,28 @@ A free, open-source finance dashboard built with **React 18, TypeScript and Vite
 - Responsive from 320px phones to wide desktops, keyboard and screen-reader friendly (WCAG 2 AA)
 - Icons from `lucide-react`, Inter font self-hosted
 
-## Run it
+## Quick start
+
+You need [Node.js](https://nodejs.org) 20 or newer. Check with `node -v`.
+
+1. Unzip the download and open a terminal in the unzipped folder (the one with `package.json`).
+2. Run:
 
 ```bash
 npm install
 npm run dev
 ```
+
+3. Open http://127.0.0.1:5193 in your browser.
+
+Works on macOS, Windows and Linux, with npm, pnpm or yarn. No API keys or environment variables.
+
+## If something goes wrong
+
+- **Opening `index.html` by double-click shows a blank page.** The app has to be served. Use `npm run dev`, or `npm run build` and then `npm run preview`.
+- **`npm: command not found`.** Install Node.js, then open a new terminal.
+- **"Unsupported engine" or a Vite error on start.** Your Node.js is older than 20. Update it and run `npm install` again.
+- **Port 5193 is taken.** Run `npm run dev -- --port 3000`.
 
 ## Full Limewell ($39)
 
