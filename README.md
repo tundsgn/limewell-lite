@@ -39,4 +39,4 @@ Get it here: **https://7tdesign.gumroad.com/l/limewell**
 
 ## License
 
-MIT, made by [7T Design](https://tundsgn.github.io/7t-studio/).
+MIT, made by [7T Design](https://7t-studio.vercel.app).
